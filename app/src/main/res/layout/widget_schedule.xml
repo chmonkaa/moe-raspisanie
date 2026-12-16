@@ -1,0 +1,14 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:padding="16dp" android:background="#171717">
+    <TextView android:id="@+id/w_title" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:text="МОЁ РАСПИСАНИЕ • 6-В"
+        android:textColor="#AFAFAF" android:textSize="11sp" android:letterSpacing="0.08" />
+    <TextView android:id="@+id/w_lesson" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:text="Загрузка расписания…"
+        android:textColor="#FFFFFF" android:textStyle="bold" android:textSize="18sp"
+        android:paddingTop="8dp" />
+    <TextView android:id="@+id/w_detail" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:textColor="#C8C8C8"
+        android:textSize="12sp" android:paddingTop="6dp" />
+</LinearLayout>
